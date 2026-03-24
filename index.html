@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raja Abimanyu ❤️ Nirthika | Wedding Invitation</title>
+  <meta
+    name="description"
+    content="Elegant South Indian wedding e-invitation for Raja Abimanyu and Nirthika"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Noto+Serif+Tamil:wght@400;500;600&family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="intro-screen" id="introScreen">
+    <div class="intro-card">
+      <p class="intro-small">திருமண அழைப்பிதழ்</p>
+      <h1 class="intro-title">Raja Abimanyu <span>❤</span> Nirthika</h1>
+      <p class="intro-text">With the blessings of our elders, we invite you to our wedding celebration</p>
+      <button id="enterInviteBtn" class="enter-btn">Open Invitation</button>
+    </div>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="petals" id="petals"></div>
+
+  <button id="musicToggle" class="music-btn" aria-label="Toggle music">
+    <span id="musicIcon">♪</span>
+  </button>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/audio/bg-music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-shine"></div>
+
+    <div class="hero-content reveal">
+      <p class="hero-tamil">அன்புடன் வரவேற்கிறோம்</p>
+      <p class="hero-subtitle">With the blessings of our elders</p>
+      <h1 class="hero-title">Wedding Invitation</h1>
+      <p class="hero-text">We cordially invite you and your family to celebrate the wedding of</p>
+
+      <div class="couple-names">
+        <h2>Raja Abimanyu</h2>
+        <div class="heart">❤</div>
+        <h2>Nirthika</h2>
+      </div>
+
+      <p class="hero-date">25 June 2026</p>
+      <p class="hero-time">Muhurtham: 10:30 AM – 11:30 AM</p>
+
+      <div class="hero-actions">
+        <a href="#details" class="hero-btn">View Details</a>
+        <a
+          href="https://wa.me/919003483497?text=We%20are%20happy%20to%20join%20your%20wedding%20celebration"
+          class="hero-btn secondary-btn"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          RSVP on WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="mouse"><div class="wheel"></div></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section-light reveal">
+      <div class="container narrow">
+        <div class="section-heading">
+          <span></span>
+          <h2>Our Special Day</h2>
+          <span></span>
+        </div>
+        <p class="section-description">
+          With hearts full of joy, we invite you to share in the beginning of our
+          new journey and bless us with your presence.
+        </p>
+      </div>
+    </section>
+
+    <section class="section couple-section reveal">
+      <div class="container couple-grid">
+        <div class="couple-photo-card">
+          <img src="assets/images/couple.jpg" alt="Couple photo" />
+        </div>
+
+        <div class="couple-story-card">
+          <div class="section-heading left-align">
+            <span></span>
+            <h2>Bride & Groom</h2>
+          </div>
+          <p>
+            We warmly welcome you to celebrate our wedding and share this joyful
+            occasion with our family and friends.
+          </p>
+          <div class="name-block">
+            <h3>Raja Abimanyu</h3>
+            <p>with</p>
+            <h3>Nirthika</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="details" class="section section-dark reveal">
+      <div class="container">
+        <div class="section-heading">
+          <span></span>
+          <h2>Wedding Details</h2>
+          <span></span>
+        </div>
+
+        <div class="card-grid">
+          <div class="glass-card">
+            <div class="card-icon">💍</div>
+            <h3>Engagement</h3>
+            <p><strong>Date:</strong> 24 June 2026</p>
+            <p><strong>Time:</strong> 6:00 PM onwards</p>
+            <p><strong>Venue:</strong> APSha Mahal, Paramakudi</p>
+          </div>
+
+          <div class="glass-card featured">
+            <div class="card-icon">🔔</div>
+            <h3>Wedding Ceremony</h3>
+            <p><strong>Date:</strong> 25 June 2026</p>
+            <p><strong>Muhurtham:</strong> 10:30 AM – 11:30 AM</p>
+            <p><strong>Venue:</strong> APSha Mahal, Paramakudi</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light reveal">
+      <div class="container">
+        <div class="section-heading">
+          <span></span>
+          <h2>Countdown to Celebration</h2>
+          <span></span>
+        </div>
+
+        <div class="countdown">
+          <div class="count-box">
+            <span id="days">00</span>
+            <small>Days</small>
+          </div>
+          <div class="count-box">
+            <span id="hours">00</span>
+            <small>Hours</small>
+          </div>
+          <div class="count-box">
+            <span id="minutes">00</span>
+            <small>Minutes</small>
+          </div>
+          <div class="count-box">
+            <span id="seconds">00</span>
+            <small>Seconds</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section venue-section reveal">
+      <div class="container narrow">
+        <div class="section-heading">
+          <span></span>
+          <h2>Venue</h2>
+          <span></span>
+        </div>
+
+        <div class="venue-card">
+          <h3>APSha Mahal</h3>
+          <p>Paramakudi, Tamil Nadu</p>
+          <div class="venue-actions">
+            <a
+              href="https://www.google.com/maps/search/APSha+Mahal+Paramakudi"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="map-btn"
+            >
+              Open in Google Maps
+            </a>
+            <a
+              href="https://wa.me/919003483497?text=Please%20share%20venue%20details"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="map-btn secondary-btn"
+            >
+              Contact Us
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light reveal">
+      <div class="container narrow">
+        <div class="section-heading">
+          <span></span>
+          <h2>Invitation Note</h2>
+          <span></span>
+        </div>
+        <p class="section-description final-note">
+          Your gracious presence will make our celebration even more memorable.
+          We look forward to welcoming you and your family on this blessed occasion.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>With love, Raja Abimanyu & Nirthika Family</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
